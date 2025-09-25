@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Isha Dhake • Portfolio</title>
+	<meta name="description" content="Personal portfolio of Isha Dhake — web developer and designer." />
+	<link rel="preconnect" href="https://fonts.googleapis.com" />
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet" />
+	<link rel="stylesheet" href="styles.css" />
+	<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>🧿</text></svg>">
+</head>
+<body>
+	<a class="skip-link" href="#main">Skip to content</a>
+
+	<header class="site-header" id="top">
+		<div class="container header-inner">
+			<a href="#top" class="logo" aria-label="Home">ID</a>
+			<button class="nav-toggle" aria-controls="nav" aria-expanded="false" aria-label="Open menu">
+				<span></span><span></span><span></span>
+			</button>
+			<nav id="nav" class="nav" aria-label="Primary">
+				<ul>
+					<li><a href="#about">About</a></li>
+					<li><a href="#projects">Projects</a></li>
+					<li><a href="#skills">Skills</a></li>
+					<li><a href="#contact">Contact</a></li>
+					<li><a href="https://1drv.ms/w/c/4883fea9b80d8574/EeSUZkzO5FhFtwZKxft9PAoBC382B9O6JUf8b5ynWNU9mA?e=KHQYZF" target="_blank" rel="noreferrer noopener">Resume</a></li>
+				</ul>
+				<button class="theme-toggle" aria-label="Toggle theme">🌓</button>
+			</nav>
+		</div>
+	</header>
+
+	<main id="main">
+		<section class="section hero" id="hero">
+			<div class="container grid-2">
+				<div class="hero-text reveal">
+					<h1>Hi, I'm <span class="accent">Isha Dhake</span>.</h1>
+					<p class="type" data-rotate='["Front‑End Developer","UI Enthusiast","Web Animator"]' data-period="2000">I build responsive, accessible websites with delightful, purposeful animations.</p>
+					<div class="cta">
+						<a class="btn primary" href="#projects">View Projects</a>
+						<a class="btn" href="#contact">Hire Me</a>
+						<a class="btn ghost" href="https://1drv.ms/w/c/4883fea9b80d8574/EeSUZkzO5FhFtwZKxft9PAoBC382B9O6JUf8b5ynWNU9mA?e=KHQYZF" target="_blank" rel="noreferrer noopener">Resume</a>
+					</div>
+				</div>
+				<div class="hero-media reveal delay-1">
+					<div class="avatar" aria-hidden="true">ID</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="section" id="about">
+			<div class="container narrow">
+				<h2 class="section-title">About</h2>
+				<p class="lead">I'm a front‑end developer who enjoys crafting clean UI, performant CSS, and pragmatic JavaScript. I care about accessibility, semantics, and micro‑interactions.</p>
+			</div>
+		</section>
+
+		<section class="section alt" id="projects">
+			<div class="container">
+				<h2 class="section-title">Projects</h2>
+				<div class="filters" role="group" aria-label="Project filters">
+					<button class="btn small active" data-filter="all">All</button>
+					<button class="btn small" data-filter="ui">UI</button>
+					<button class="btn small" data-filter="animation">Animation</button>
+					<button class="btn small" data-filter="responsive">Responsive</button>
+				</div>
+				<div class="projects-grid">
+					<article class="card reveal" data-tags="responsive ui">
+						<div class="card-media" aria-hidden="true"></div>
+						<div class="card-body">
+							<h3>Responsive Portfolio</h3>
+							<p>Static site built with semantic HTML, modern CSS, and vanilla JS animations.</p>
+							<div class="card-actions">
+								<a href="#" class="btn small" aria-label="View live demo of Responsive Portfolio">Live</a>
+								<a href="#" class="btn small ghost" aria-label="View code for Responsive Portfolio">Code</a>
+							</div>
+						</div>
+					</article>
+
+					<article class="card reveal delay-1" data-tags="ui animation">
+						<div class="card-media" aria-hidden="true"></div>
+						<div class="card-body">
+							<h3>Interactive Gallery</h3>
+							<p>Grid gallery with filter, lightbox, and smooth transitions. No frameworks.</p>
+							<div class="card-actions">
+								<a href="#" class="btn small">Live</a>
+								<a href="#" class="btn small ghost">Code</a>
+							</div>
+						</div>
+					</article>
+
+					<article class="card reveal delay-2" data-tags="responsive">
+						<div class="card-media" aria-hidden="true"></div>
+						<div class="card-body">
+							<h3>Landing Page</h3>
+							<p>Marketing page with responsive grid, CSS clamp typography, and a11y nav.</p>
+							<div class="card-actions">
+								<a href="#" class="btn small">Live</a>
+								<a href="#" class="btn small ghost">Code</a>
+							</div>
+						</div>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<section class="section" id="testimonials">
+			<div class="container">
+				<h2 class="section-title">Testimonials</h2>
+				<div class="testimonials-grid">
+					<figure class="testimonial reveal">
+						<blockquote>"Isha delivered pixel‑perfect UI and smooth interactions ahead of schedule."</blockquote>
+						<figcaption>— Client A</figcaption>
+					</figure>
+					<figure class="testimonial reveal delay-1">
+						<blockquote>"Great eye for detail and accessibility. Highly recommended!"</blockquote>
+						<figcaption>— Client B</figcaption>
+					</figure>
+				</div>
+			</div>
+		</section>
+
+		<section class="section alt" id="experience">
+			<div class="container">
+				<h2 class="section-title">Experience</h2>
+				<ol class="timeline">
+					<li class="reveal">
+						<h3>Front‑End Developer • Freelance</h3>
+						<p class="muted">2023 — Present</p>
+						<p>Building responsive websites, landing pages, and interactive components with HTML, CSS, and JavaScript.</p>
+					</li>
+					<li class="reveal delay-1">
+						<h3>Web Design Intern</h3>
+						<p class="muted">2022 — 2023</p>
+						<p>Collaborated on UI improvements, accessibility audits, and performance optimizations.</p>
+					</li>
+				</ol>
+			</div>
+		</section>
+
+		<section class="section" id="skills">
+			<div class="container narrow">
+				<h2 class="section-title">Skills</h2>
+				<ul class="chip-list">
+					<li>HTML5</li>
+					<li>CSS3</li>
+					<li>JavaScript (ES6+)</li>
+					<li>Responsive Design</li>
+					<li>Accessibility (a11y)</li>
+					<li>Git & GitHub</li>
+				</ul>
+			</div>
+		</section>
+
+		<section class="section alt" id="contact">
+			<div class="container narrow">
+				<h2 class="section-title">Contact</h2>
+				<form class="contact-form" name="contact" netlify>
+					<div class="form-row">
+						<label for="name">Name</label>
+						<input id="name" name="name" type="text" autocomplete="name" required />
+					</div>
+					<div class="form-row">
+						<label for="email">Email</label>
+						<input id="email" name="email" type="email" autocomplete="email" required />
+					</div>
+					<div class="form-row">
+						<label for="message">Message</label>
+						<textarea id="message" name="message" rows="5" required></textarea>
+					</div>
+					<button class="btn primary" type="submit">Send</button>
+				</form>
+			</div>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container footer-inner">
+			<p>© <span id="year"></span> Isha Dhake. All rights reserved.</p>
+			<ul class="social">
+				<li><a href="https://github.com/" target="_blank" rel="noreferrer noopener">GitHub</a></li>
+				<li><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer noopener">LinkedIn</a></li>
+			</ul>
+		</div>
+	</footer>
+
+	<button class="back-to-top" aria-label="Back to top">↑</button>
+
+	<script src="script.js"></script>
+</body>
+</html>
+
+
